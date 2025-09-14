@@ -1,32 +1,52 @@
 {
-  "name": "mcp-cncf-lookup",
-  "version": "1.0.0",
-  "description": "本地运行的 CNCF Landscape 查询 MCP 服务",
+  "name": "mcp-scaffold",
+  "version": "0.1.0",
+  "description": "MCP服务器开发脚手架 - 快速创建自定义的Model Context Protocol服务器",
+  "type": "module",
+  "main": "index.js",
   "bin": {
-    "mcp-cncf-lookup": "./index.js"
+    "mcp-scaffold": "./index.js"
   },
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js",
-    "mcp": "node index.js"
+    "dev": "node --inspect index.js",
+    "test": "node test.js",
+    "build": "echo 'No build step required for this project'",
+    "lint": "echo 'Add your linting command here'"
   },
   "keywords": [
     "mcp",
-    "cncf",
-    "landscape",
+    "model-context-protocol",
     "ai",
-    "cherry-studio"
+    "llm",
+    "scaffold",
+    "template",
+    "server",
+    "tools"
   ],
-  "preferGlobal": true,
+  "author": "Your Name <your.email@example.com>",
   "license": "MIT",
-  "author": "jiaquanchao@gmail.com",
-  "type": "module",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.0",
-    "axios": "^1.12.1",
-    "js-yaml": "^4.1.0"
+    "@modelcontextprotocol/sdk": "^0.6.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.10"
-  }
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/mcp-scaffold.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/mcp-scaffold/issues"
+  },
+  "homepage": "https://github.com/your-username/mcp-scaffold#readme",
+  "files": [
+    "index.js",
+    "tools.js",
+    "README.md",
+    "package.json"
+  ]
 }
