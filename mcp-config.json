@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "mcp-cncf-lookup": {
+      "command": "npx",
+      "args": ["-y", "mcp-cncf-lookup"],
+      "name": "mcp-cncf-lookup",
+      "baseUrl": "",
+      "isActive": true,
+      "description": "CNCF Landscape查询工具，用于获取云原生项目信息"
+    }
+  },
+  "tools": {
+    "cncf_landscape_lookup": {
+      "name": "cncf_landscape_lookup",
+      "description": "查询CNCF Landscape数据，获取云原生项目的成熟度级别、分类和详细信息。当用户询问任何云原生项目信息时使用此工具。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "project_name": {
+            "type": "string",
+            "description": "要查询的项目名称（支持模糊匹配）"
+          }
+        },
+        "required": ["project_name"]
+      }
+    }
+  },
+  "metadata": {
+    "name": "CNCF Landscape MCP Server",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "description": "提供CNCF Landscape项目查询功能的MCP服务器",
+    "homepage": "https://github.com/yourusername/mcp-cncf-landscape",
+    "license": "MIT"
+  }
+}

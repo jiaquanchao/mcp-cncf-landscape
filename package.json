@@ -1,0 +1,32 @@
+{
+  "name": "mcp-cncf-lookup",
+  "version": "1.0.0",
+  "description": "本地运行的 CNCF Landscape 查询 MCP 服务",
+  "bin": {
+    "mcp-cncf-lookup": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "mcp": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "cncf",
+    "landscape",
+    "ai",
+    "cherry-studio"
+  ],
+  "preferGlobal": true,
+  "license": "MIT",
+  "author": "jiaquanchao@gmail.com",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "axios": "^1.12.1",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

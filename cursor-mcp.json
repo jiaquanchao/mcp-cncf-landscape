@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "mcp-cncf-lookup": {
+        "command": "npx",
+        "args": ["-y", "mcp-cncf-lookup"],
+        "name": "mcp-cncf-lookup",
+        "baseUrl": "",
+        "isActive": true
+      }
+    }
+  }
+}

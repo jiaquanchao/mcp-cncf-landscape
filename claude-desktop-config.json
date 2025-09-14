@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-cncf-lookup": {
+      "command": "npx",
+      "args": ["-y", "mcp-cncf-lookup"]
+    }
+  }
+}
